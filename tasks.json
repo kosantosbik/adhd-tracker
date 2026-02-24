@@ -1,0 +1,10 @@
+{
+  "timezone": "Europe/Warsaw",
+  "daily": [
+    { "id": "sabah", "title": "sabah namazi", "start": "04:47", "deadline": "06:27" },
+    { "id": "oglen",  "title": "oglen namazi",  "start": "11:58", "deadline": "14:44" },
+    { "id": "ikindi",  "title": "ikindi namazi",  "start": "14:44", "deadline": "17:20" },
+    { "id": "aksam",  "title": "aksam namazi",  "start": "17:20", "deadline": "18:48" },
+    { "id": "yatsi",  "title": "yatsi namazi",  "start": "18:48", "deadline": "23:59" }
+  ]
+}
